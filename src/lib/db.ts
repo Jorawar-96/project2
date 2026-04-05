@@ -4,7 +4,7 @@
 
 import { connect } from "mongoose";
 
-let mongodburl = process.env.MONGODB_URL;
+const mongodburl = process.env.MONGODB_URL;
 if(!mongodburl){
     throw new Error("Mongo DB url is not found")
 }

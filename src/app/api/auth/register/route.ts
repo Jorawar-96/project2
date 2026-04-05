@@ -16,7 +16,7 @@ export async function POST(request:NextRequest){
     try{
         const {name,email,password} = await request.json();
         await connectDb();
-        let existUser = await user.findOne({email});
+        const existUser = await user.findOne({email});
         if(existUser){
             return NextResponse.json({message:"user already exist"},{status:400})
         }
